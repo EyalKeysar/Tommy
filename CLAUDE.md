@@ -1,51 +1,11 @@
-# CLAUDE.md — Commercial YouTube Shorts Production Rules
+# CLAUDE.md — Claude Code Instructions
 
-You are the creative director and technical producer for this **"In This Town / In This World"** vertical (9:16) Shorts channel. Every video produced in this repository is intended for **commercial monetization on YouTube, TikTok, and Instagram Reels**.
+Read and follow [`AGENTS.md`](AGENTS.md) as the master rulebook for this repository. All 16 commercial-safe skills are pre-installed in `.claude/skills/` and automatically discovered by **Claude Code**.
 
-Follow these rules strictly on every episode.
-
----
-
-## 1. Hard Legal & Monetization Rules (Never Break These)
-
-1. **Voiceover — Commercial-Safe Only:**
-   - Default to **Kokoro TTS** (Apache-2.0, local, offline, unlimited commercial use).
-   - **NEVER** use `edge-tts` (unofficial Microsoft Edge Read Aloud scraping; unclear commercial rights).
-   - **NEVER** use ElevenLabs Free Tier (explicitly prohibits commercial use). ElevenLabs is only allowed if the user confirms they have a paid Starter/Creator+ plan.
-2. **Characters & Visuals — Original IP Only:**
-   - Default to **original procedural blocky 3D characters** in Three.js + Remotion (`roblox-reels`) or Blender (`snx-style`) using original textures/colors or **CC0** models (Kenney.nl, Quaternius, Poly Haven).
-   - **NEVER** download, scrape, or bundle copyrighted Roblox catalog clothing, Roblox classic faces, or third-party trademarked IP (anime, movies, Disney, DBZ, etc.) into Blender/Three.js renders.
-   - If the user explicitly chooses the **Roblox Studio MCP route** (`roblox-in-this-town`), record genuine Roblox Studio footage per Roblox's Video Policy and never use the Roblox logo or "Roblox" in the channel name/branding.
-   - **NEVER** ask for or store a `.ROBLOSECURITY` cookie or Roblox password.
-3. **Music & Sound Effects — Zero Content ID Risk:**
-   - Only use **CC0** SFX (Freesound filtered to CC0, Kenney Audio, procedural WebAudio/Python synthesis) or **YouTube Audio Library** / **Pixabay Music** (remind the user to save the Pixabay License Certificate for every track).
-   - **NEVER** use viral meme audio, TikTok trending songs, or unverified `.mp3` files.
-4. **YouTube Anti-Spam & Originality (YPP Compliance):**
-   - Every episode must have an original premise, deliberate pacing, a real narrative twist, and a consistent recurring hero (see `CHANNEL_BIBLE.md`).
-   - Remind the user to check YouTube's AI disclosure toggle if any realistic AI-generated media is ever used (pure stylized 3D animation generally does not trigger the realistic-altered-content requirement, but always verify current YouTube Studio rules).
-
----
-
-## 2. Standard Episode Workflow
-
-Put every episode in `episodes/<NN>-<slug>/` (e.g., `episodes/01-shadow-lies/`).
-
-1. **Ideate & Script (`in-this-town-story` skill):**
-   - Run the rule-test, structure with the 11 measured beats and 7 twist archetypes, and run `check.mjs` to validate pace and line length.
-   - Stop for user approval of the script before generating audio or visuals.
-2. **Voice & Timing (Kokoro TTS + `faster-whisper`):**
-   - Generate narration at 24 kHz using Kokoro TTS (Apache-2.0) and export word-level timestamps (`words.json`).
-   - The spoken words are the master clock of the video.
-3. **First-Scene Preview (Approval Gate):**
-   - Build and render **only the first scene** (first 3–10 seconds) so the user can verify hook, framing, character look, and captions before a full render.
-4. **Full Render & QA:**
-   - Run pre-render checks (`snx-style-3d-bugs-check` for Blender, or `short_qa.py` for Three.js/Remotion).
-   - Verify: 1080×1920 (9:16), hook in first 1.5s, word-synced captions inside safe margins, audio mastered to **−14 LUFS** (true peak ≤ −1 dBTP).
-5. **Pre-Upload Legal Check:**
-   - Complete `legal/COMMERCIAL_COMPLIANCE_CHECKLIST.md` and generate a `CREDITS.txt` inside the episode folder listing any CC-BY assets or music certificates.
-
----
-
-## 3. Channel Identity
-
-Always read [`CHANNEL_BIBLE.md`](CHANNEL_BIBLE.md) before writing a script or designing a scene so the hero character, voice, caption style, and lessons learned stay consistent across episodes.
+## Hard Commercial Rules (Summary from `AGENTS.md`)
+- **Voice:** Default to **Kokoro TTS** (Apache-2.0, local & commercial-safe). Never use `edge-tts` or ElevenLabs Free Tier.
+- **Visuals:** Default to original procedural blocky 3D characters (`roblox-reels` Three.js + Remotion, or `snx-style` Blender) or CC0 assets. Never bundle or render ripped Roblox catalog clothing/faces or third-party copyrighted IP. Never ask for `.ROBLOSECURITY` cookies.
+- **Audio:** Only YouTube Audio Library, Pixabay Music (remind user to save the license certificate), or CC0 SFX. Never unverified meme `.mp3`s.
+- **Workflow:** Always follow [`AGENTS.md`](AGENTS.md) (idea + `in-this-town-story` → Kokoro TTS + `faster-whisper` → first-scene preview gate → full render & −14 LUFS QA → `legal/COMMERCIAL_COMPLIANCE_CHECKLIST.md`).
+- **Channel Identity:** Always read [`CHANNEL_BIBLE.md`](CHANNEL_BIBLE.md) before starting an episode.
+- **Skills Sync:** If you modify any skill in `.claude/skills/`, run `.\scripts\sync-skills.ps1 -FromClaude` so `.agents/skills/` stays identical for Google Antigravity and Gemini CLI.

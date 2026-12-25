@@ -1,6 +1,6 @@
 # Third-Party Notices & Attributions
 
-This repository bundles open-source Claude Code skills from the community. Each skill retains its original license file inside its `.claude/skills/<skill>/` directory, and verbatim copies of upstream licenses are stored in [`legal/licenses/`](licenses/).
+This repository bundles open-source agent skills from the community, mirrored identically in `.agents/skills/` (for Google Antigravity, Gemini CLI, Codex, OpenCode) and `.claude/skills/` (for Claude Code). Each skill retains its original license file inside its skill directory, and verbatim copies of upstream licenses are stored in [`legal/licenses/`](licenses/).
 
 | Bundled Folder | Upstream Repository | Author / Copyright | License | Modifications Made in This Repo |
 |---|---|---|---|---|

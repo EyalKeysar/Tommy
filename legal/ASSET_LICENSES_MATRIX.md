@@ -29,7 +29,8 @@ Verified on **December 25, 2026**. All items marked **SAFE** are cleared for com
 | **Three.js** | MIT | **SAFE** | Unlimited commercial use. |
 | **Remotion** | Remotion License | **SAFE (≤3 people)** | Free commercial use for individuals & organizations with ≤3 people. |
 | **Python / Node.js / Git** | PSF / MIT / GPL-2.0 | **SAFE** | Standard developer runtimes. |
-| **Claude Code** | Anthropic Commercial Terms | **SAFE** | Requires paid Claude Pro/Max/API plan; Anthropic assigns/permits commercial use of outputs under its Consumer/Commercial Terms. |
+| **Google Antigravity / Gemini CLI / Gemini API** | Google AI / Gemini API Terms | **SAFE** | Commercial use is permitted on both Free and Paid tiers. **Important privacy distinction:** Free Tier API inputs/outputs may be used by Google to improve models; switch to the **Paid Tier** (Google Cloud Billing) for private/no-training commercial use or if serving EU/UK/Swiss users directly via an API app. |
+| **Claude Code** | Anthropic Commercial Terms | **SAFE** | Requires paid Claude Pro/Max/API plan; Anthropic permits commercial use of outputs under its Consumer/Commercial Terms. |
 | **mcp-for-blender** (`ahujasid`) | GPL-3.0 | **SAFE** | Optional live Blender bridge; GPL covers the plugin code, not your videos. |
 
 ---

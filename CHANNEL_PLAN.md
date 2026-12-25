@@ -16,7 +16,8 @@ Run `.\scripts\setup-windows.ps1` to check what is already installed, or `.\scri
 | **Node.js (LTS)** | MIT | Remotion + Three.js rendering & story pace checker |
 | **FFmpeg** | LGPL/GPL | Video/audio assembly and −14 LUFS loudness mastering |
 | **Blender** *(optional if using Three.js/Remotion only)* | GPL-3.0 | Local 3D rendering for `snx-style` Blender scenes |
-| **Claude Code** | Commercial subscription | AI director & coder (requires **Claude Pro**, ~$20/month — the only paid tool) |
+| **Google Antigravity / Gemini CLI** | Google Terms (Free & Paid tiers) | AI director, coder & multimodal video QA — works natively with `AGENTS.md`, `GEMINI.md`, and `.agents/skills/` |
+| **Claude Code** *(optional alternative)* | Commercial subscription | AI director & coder (requires Claude Pro ~$20/mo) — works natively with `CLAUDE.md` and `.claude/skills/` |
 
 ### Optional (All Free)
 - **VS Code** — inspect scripts, configs, and JSON timelines
@@ -65,5 +66,6 @@ Run `.\scripts\setup-windows.ps1` to check what is already installed, or `.\scri
 ---
 
 ## 4. Cost Breakdown
-- **Claude Pro (includes Claude Code):** ~$20/month
+- **Google Gemini CLI / Antigravity:** **$0** to start (free tier available; optional Google AI / Gemini API pay-as-you-go if you want private non-training API usage)
+- **Claude Pro (optional, if using Claude Code):** ~$20/month
 - **Skills, Remotion (≤3 people), Three.js, Blender, FFmpeg, Kokoro TTS, Whisper, CC0 assets:** **$0**
